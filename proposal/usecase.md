@@ -17,7 +17,6 @@
 | UC3 | ตรวจสอบ Certificate อัตโนมัติ | เจ้าหน้าที่ฝ่ายวิชาการ | R02            |
 | UC4 | ดูรายการและผลตรวจ Certificate | เจ้าหน้าที่ฝ่ายวิชาการ | R09            |
 | UC5 | ดู log การอัปโหลด             | เจ้าหน้าที่ฝ่ายวิชาการ | R10            |
-| UC6 | ออก Certificate พร้อม QR Code | Thai MOOC              | R01            |
 
 ## 3. Use Case Diagram (ร่าง · Mermaid)
 
@@ -35,7 +34,6 @@ flowchart LR
   end
   A1 --- UC1
   A1 --- UC2
-  A2 --- UC3
   A2 --- UC4
   A2 --- UC5
   UC1 -. "«include»" .-> UC3
